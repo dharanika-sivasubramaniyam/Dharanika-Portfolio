@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dharanika Sivasubramaniyam | Electrical Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root{--bg:#f7f9fc;--card:#ffffff;--accent:#2563eb;--muted:#6b7280;--text:#0f1724;--radius:14px;--shadow:0 18px 40px rgba(2,6,23,0.07);}    
+    [data-theme="dark"]{--bg:#0b1220;--card:#0f1724;--accent:#60a5fa;--muted:#9aa7bf;--text:#e6eef8}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+    .container{max-width:1100px;margin:0 auto;padding:1rem}
+    .nav{display:flex;justify-content:space-between;align-items:center;padding:0.6rem 0}
+    .logo{font-weight:700}
+    .links{display:flex;gap:.6rem;align-items:center}
+    a{color:var(--accent);text-decoration:none}
+    .btn{background:var(--accent);color:#fff;padding:.5rem .9rem;border-radius:999px;font-weight:600;text-decoration:none}
+    .section{padding:3.25rem 0}
+    .hero{display:block}
+    .h1{font-size:2.25rem;margin:0}
+    .sub{color:var(--muted);margin-top:.5rem}
+    .card{background:var(--card);padding:1.1rem;border-radius:var(--radius);box-shadow:var(--shadow)}
+    .grid{display:grid;gap:1rem}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+    .tags{display:flex;gap:.4rem;flex-wrap:wrap}
+    .tag{background:rgba(37,99,235,.08);color:var(--accent);padding:4px 10px;border-radius:999px;font-weight:600;font-size:.75rem}
+    .timeline{display:flex;flex-direction:column;gap:1rem}
+    .skill{display:flex;flex-direction:column;gap:.4rem}
+    .track{background:rgba(15,23,36,.06);border-radius:10px;overflow:hidden}
+    .fill{height:12px;background:var(--accent);width:50%}
+    .footer{text-align:center;color:var(--muted);font-size:.9rem;padding:2rem 0}
+    .kpi{display:flex;gap:1rem;flex-wrap:wrap}
+    .kpi .box{background:linear-gradient(135deg,#fff,#f1f7ff);padding:1rem;border-radius:12px;box-shadow:var(--shadow);min-width:140px;text-align:center}
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header class="container">
+    <nav class="nav">
+      <div class="logo">Dharanika S.</div>
+      <div class="links">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="btn">Contact</a>
+        <button id="theme-toggle" aria-label="Toggle theme" style="background:none;border:none;cursor:pointer;font-size:1.1rem;">🌙</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="section hero" id="hero">
+      <div>
+        <h1 class="h1">Dharanika Sivasubramaniyam</h1>
+        <p class="sub">Electrical Engineer • PCB Designer • Embedded Systems Enthusiast</p>
+        <p class="muted" style="margin-top:1rem;max-width:640px">
+          A driven electrical engineer possessing a robust analytical mindset and exceptional problem-solving abilities. 
+          I build practical hardware-software prototypes (PCB design, sensor systems) and full-stack front-end demos. 
+          Always learning and focused on real-world impact.
+        </p>
+
+        <div style="margin-top:1.25rem;display:flex;gap:.6rem;flex-wrap:wrap">
+          <a class="btn" href="#contact">Hire / Contact</a>
+          <a class="" href="mailto:dharanikasivasubramaniyam235@gmail.com">dharanikasivasubramaniyam235@gmail.com</a>
+          <a href="https://www.linkedin.com/in/dharanika-sivasubramaniyam-75274b2b1?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">linkedin.com/in/dharanika-sivasubramaniyam</a>
+        </div>
+
+        <div style="margin-top:1.6rem" class="kpi">
+          <div class="box card"><div style="font-weight:700;font-size:1.25rem">14-day</div><div class="muted">PCB Design Internship</div></div>
+          <div class="box card"><div style="font-weight:700;font-size:1.25rem">2</div><div class="muted">Product & Hobby Projects</div></div>
+          <div class="box card"><div style="font-weight:700;font-size:1.25rem">8.09</div><div class="muted">CGPA (BE EEE)</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <h2 class="section-title">Projects</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Intelligrip — Smart Glove Solution</h3>
+          <div class="muted">Product Development (Present)</div>
+          <p style="margin-top:.6rem">A smart glove that assists elderly people — combines communication, health monitoring and automated medication reminders. Embedded sensors + microcontroller + cloud notifications. I worked on hardware integration and prototype PCB design.</p>
+          <div style="margin-top:.6rem" class="tags"><span class="tag">Embedded</span><span class="tag">IoT</span><span class="tag">Healthcare</span></div>
+        </div>
+
+        <div class="card">
+          <h3>Weather Monitoring System</h3>
+          <div class="muted">Hobby Project (Present)</div>
+          <p style="margin-top:.6rem">Real-time weather station using microcontroller and sensors (temp, humidity, pressure). Data displayed on LCD and transmitted wirelessly for remote monitoring and logging.</p>
+          <div style="margin-top:.6rem" class="tags"><span class="tag">Sensors</span><span class="tag">Wireless</span><span class="tag">Data Logging</span></div>
+        </div>
+
+        <div class="card">
+          <h3>Web & Software — Front-end demos</h3>
+          <div class="muted">Personal / Academic</div>
+          <p style="margin-top:.6rem">Small full-stack and front-end demos built with HTML/CSS/JS for project presentation and UI prototypes.</p>
+          <div style="margin-top:.6rem" class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <h2 class="section-title">Work Experience & Internships</h2>
+      <div class="timeline">
+        <div class="card">
+          <h4>Intern — ENTHU Technology Solutions Pvt Ltd</h4>
+          <div class="muted">Coimbatore | Jun 2024 – Jul 2024</div>
+          <p style="margin-top:.6rem">14-day internship focused on PCB designing using Eagle. Gained practical experience in schematic capture, PCB layout and basic DFM checks.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <h2 class="section-title">Skills & Tools</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start">
+        <div class="card">
+          <h4 style="margin:0 0 .5rem 0">Technical</h4>
+          <div class="skill"><div class="muted">Eagle (PCB)</div><div class="track"><div class="fill" style="width:82%"></div></div></div>
+          <div class="skill"><div class="muted">MATLAB</div><div class="track"><div class="fill" style="width:75%"></div></div></div>
+          <div class="skill"><div class="muted">LTSpice</div><div class="track"><div class="fill" style="width:70%"></div></div></div>
+          <div class="skill"><div class="muted">Embedded C / Microcontrollers</div><div class="track"><div class="fill" style="width:70%"></div></div></div>
+        </div>
+
+        <div class="card">
+          <h4 style="margin:0 0 .5rem 0">Soft Skills & Tools</h4>
+          <div class="skill"><div class="muted">Communication</div><div class="track"><div class="fill" style="width:85%"></div></div></div>
+          <div class="skill"><div class="muted">Adaptability</div><div class="track"><div class="fill" style="width:88%"></div></div></div>
+          <div class="skill"><div class="muted">Version Control / VS Code</div><div class="track"><div class="fill" style="width:70%"></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+      <h2 class="section-title">Education</h2>
+      <div class="cards">
+        <div class="card">
+          <h4>BE — Electrical and Electronics</h4>
+          <div class="muted">Dr. Mahalingam College of Engineering and Technology</div>
+          <p style="margin-top:.5rem">CGPA: <strong>8.09</strong></p>
+        </div>
+        <div class="card">
+          <h4>HSC — Srinivasa Matriculation Higher Secondary School</h4>
+          <div class="muted">82.82%</div>
+        </div>
+        <div class="card">
+          <h4>SSLC — Srinivasa Matriculation Higher Secondary School</h4>
+          <div class="muted">73.62%</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Workshops -->
+    <section id="certs" class="section">
+      <h2 class="section-title">Certifications & Workshops</h2>
+      <div class="cards">
+        <div class="card"><h4>Slide Fest — Certification</h4><div class="muted">Bannari Amman Institute of Technology</div></div>
+        <div class="card"><h4>Ideation & Hackathon 2.0 — Certification</h4><div class="muted">SRM Institute of Science and Technology</div></div>
+        <div class="card"><h4>Battery Pack Design — Workshop</h4><div class="muted">Dr. MCET</div></div>
+        <div class="card"><h4>IoT Programming using LoRa — Workshop</h4><div class="muted">Dr. MCET</div></div>
+      </div>
+    </section>
+
+    <!-- Languages & Interests -->
+    <section class="section">
+      <div style="display:flex;gap:1rem;flex-wrap:wrap;align-items:center">
+        <div class="card" style="min-width:220px">
+          <h4>Languages</h4>
+          <p class="muted">English (Excellent), Tamil (Native)</p>
+        </div>
+        <div class="card" style="flex:1">
+          <h4>Interests</h4>
+          <p class="muted">PCB Designing, Power Electronics, Front-End Development, IoT</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <h2 class="section-title">Contact</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
+        <div class="card">
+          <h4>Get in touch</h4>
+          <p class="muted">Email: <a href="mailto:dharanikasivasubramaniyam235@gmail.com">dharanikasivasubramaniyam235@gmail.com</a></p>
+          <p class="muted">Phone: +91 7397628950</p>
+          <p class="muted">LinkedIn: <a href="https://www.linkedin.com/in/dharanika-sivasubramaniyam-75274b2b1?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">linkedin.com/in/dharanika-sivasubramaniyam</a></p>
+        </div>
+        <form class="card" onsubmit="return false">
+          <label style="display:block;margin-bottom:.45rem">Name</label>
+          <input required style="width:100%;padding:.6rem;border-radius:8px;border:1px solid rgba(15,23,36,.06);margin-bottom:.6rem" />
+          <label style="display:block;margin-bottom:.45rem">Email</label>
+          <input type="email" required style="width:100%;padding:.6rem;border-radius:8px;border:1px solid rgba(15,23,36,.06);margin-bottom:.6rem" />
+          <label style="display:block;margin-bottom:.45rem">Message</label>
+          <textarea rows="4" required style="width:100%;padding:.6rem;border-radius:8px;border:1px solid rgba(15,23,36,.06)"></textarea>
+          <div style="margin-top:.6rem;text-align:right"><button class="btn">Send Message</button></div>
+        </form>
+      </div>
+    </section>
+
+    <div class="footer">© 2025 Dharanika Sivasubramaniyam — Built with care • <a href="#hero">Back to top</a></div>
+  </main>
+
+  <script>
+    // Theme toggle
+    const toggle = document.getElementById('theme-toggle');
+    const html = document.documentElement;
+    function updateIcon(){toggle.textContent = html.getAttribute('data-theme') === 'dark' ? '☀️' : '🌙'}
+    toggle.addEventListener('click', ()=>{const cur = html.getAttribute('data-theme');html.setAttribute('data-theme', cur==='dark'?'light':'dark');updateIcon();});
+    updateIcon();
+
+    // Simple reveal on scroll
+    const obs = new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.style.opacity=1;e.target.style.transform='none';e.target.style.transition='all .6s ease-out';obs.unobserve(e.target)}})},{threshold:.12});
+    document.querySelectorAll('.card, .kpi .box').forEach(el=>{el.style.opacity=0;el.style.transform='translateY(18px)';obs.observe(el)});
+
+    // Contact form stub
+    document.querySelector('form').addEventListener('submit', e=>{e.preventDefault();alert('Message sending not configured. I can wire this to Formspree / Netlify forms if you want.');});
+  </script>
+</body>
+</html>
